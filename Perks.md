@@ -1,5 +1,5 @@
 We want every support to be rewarded.
-If you're not sure how to support this project, check out the Donate/Subscribe page.
+If you're not sure how to support this project, check out the [Donate/Subscribe page](https://github.com/pepellou/bechess/wiki/Donate-or-subscribe).
 
 # How to redeem a perk?
 
@@ -12,7 +12,7 @@ If after a week we didn't, then please contact us (via PM on twitch).
 ## Basic 👌 (sub tier-1 / 5$ / 500 bits)
 
 You can choose one of:
-* 10-games Match against Pepe (max 10 min games, any chess variant supported by lichess.org)
+* 10-games Match against Pepe (max 10 min games, any chess variant supported by [lichess.org](https://lichess.org/))
 * Choose the subject for the next stream (anything as long as it's chess-related)
 
 ## Intermediate 💪 (sub tier-2 / 10$ / 1000 bits)
@@ -53,4 +53,4 @@ Another example: you donate 15$ and ask Pepe for a match **and** a 1h private le
 A 1h private lesson takes at least 1 hour of Pepe time. A match can take up to 3 hours.
 If subscriptions start to rain (why not? 😏) and everyone redeems these perks, it might be required to cancel the cumulativeness and allow redeeming the first donation/subscription.
 
-However, as stated at the beginning of this page, **We want every support to be rewarded**, so in that case we would come up with something that is both benefitial for the supporters and not very time-costly for Pepe.
+However, as stated at the beginning of this page, **We want every support to be rewarded**, so in that case, we would come up with something that is both beneficial for the supporters and not very time-costly for Pepe.
