@@ -4,6 +4,8 @@ First, there's the obvious fact that this project is only possible because of YO
 
 But also every support has its award. Please check out [the Perks page](https://github.com/pepellou/bechess/wiki/Perks) to see what can you get.
 
+Finally, you'll appear in [our supporters page](https://github.com/pepellou/bechess/wiki/Supporters).
+
 
 # How can I support this?
 
