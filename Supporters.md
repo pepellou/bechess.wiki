@@ -41,17 +41,17 @@ First sub date         Who          Type   Months Perk
 # Bits
 
 ```
-Who                  Bits
--------------------- ------
-jasonpierresweeney   500
-laurenod3            400
-abjugaor             200
-fabi_caruana         75
-salah71              60
-radioactive74life    25
-xxgamerjasonxx       12
-mainsequence12       11
-keyossa              10
-romanchessmaster     5
+Who                  Bits   Perk
+-------------------- ------ ----------
+jasonpierresweeney   500    Basic
+laurenod3            400    -
+abjugaor             200    -
+fabi_caruana         75     -
+salah71              60     -
+radioactive74life    25     -
+xxgamerjasonxx       12     -
+mainsequence12       11     -
+keyossa              10     -
+romanchessmaster     5      -
 ```
 **Note:** I see no way to see the whole list (only the top 10), so I cross my fingers 🤞 to keep this updated by the time there's more than 10 people with >= 500 bits donated.
