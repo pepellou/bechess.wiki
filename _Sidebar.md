@@ -4,16 +4,16 @@
 [Community](Community)   
 [FAQ](FAQ)
 
-**Users**
+**Users**   
 [Install](Install)   
 [Docs](Docs)
 
-**Supporters**
+**Supporters**   
 [Perks](Perks)   
 [List of supporters](Supporters)   
 [How to support](Donate-or-subscribe)
 
-**Developers**
+**Developers**   
 [Build](Build)   
 [Contribute](https://github.com/pepellou/bechess/blob/master/CONTRIBUTING.md)   
 [Tips & Tools](Development-tips)   
