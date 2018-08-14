@@ -1,0 +1,1 @@
+This is the _BeChess_ wiki. [Wiki Home](https://github.com/pepellou/bechess/wiki)
