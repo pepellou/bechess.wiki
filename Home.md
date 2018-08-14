@@ -6,7 +6,7 @@
 - **[Install](Install)**
 - [Documentation](Docs)
 
-## Supporters**
+## Supporters
 
 - [Perks](Perks)
 - [List of supporters](Supporters)
