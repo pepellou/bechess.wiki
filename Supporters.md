@@ -26,16 +26,18 @@ Date                   Who         How much   Message                Perk
 # Subscriptions
 
 ```
-First sub date         Who          Type   Months Perk
----------------------- ------------ ------ ------ -------------------------------
+Date                   Who          Type   Month  Perk
+---------------------- ------------ ------ ----- -------------------------------
 08/15/2018 01:25 AM    dirgym       Tier-1    1   Basic
 08/15/2018 01:21 AM    xtyson       Tier-1    1   Basic
+08/08/2018 10:16 PM    JackyShowss  Tier-1    2   2 x Basic or 1 x Intermediate
 08/05/2018 09:18 PM    chessbrah    Tier-1    1   Basic
 07/28/2018 09:22 AM    dvilchezm    Tier-1    1   Basic
-07/03/2018 09:51 PM    JackyShowss  Tier-1    2   2 x Basic or 1 x Intermediate
+07/08/2018 06:25 PM    Comma94      Tier-1    2   2 x Basic or 1 x Intermediate
+07/03/2018 09:51 PM    JackyShowss  Tier-1    1   -
 05/13/2018 11:19 PM    cleverbeans  Tier-1    1   Basic
 05/13/2018 07:57 PM    12probando   Tier-1    1   Basic
-05/11/2018 12:27 AM    Comma94      Tier-1    2   2 x Basic or 1 x Intermediate
+05/11/2018 12:27 AM    Comma94      Tier-1    1   -
 03/30/2018 10:37 AM    snabeljoel   Tier-1    1   Basic
 03/18/2018 09:50 PM    TerribleJoe1 Tier-1    1   Basic
 ```
