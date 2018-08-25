@@ -28,6 +28,9 @@ Date                   Who         How much   Message                Perk
 ```
 Date                   Who          Type   Month  Perk
 ---------------------- ------------ ------ ----- -------------------------------
+08/25/2018 06:05 PM    chesskudo    Tier-1    1   Basic
+08/25/2018 03:49 PM    manishgori   Tier-1    1   Basic
+08/23/2018 06:25 PM    drobille     Tier-1    1   Basic
 08/15/2018 01:25 AM    dirgym       Tier-1    1   Basic
 08/15/2018 01:21 AM    xtyson       Tier-1    1   Basic
 08/08/2018 10:16 PM    JackyShowss  Tier-1    2   2 x Basic or 1 x Intermediate
