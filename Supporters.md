@@ -51,15 +51,15 @@ Date                   Who          Type   Month  Perk
 ```
 Who                  Bits   Perk
 -------------------- ------ ----------
-jasonpierresweeney   500    Basic
+JasonPierreSweeney   500    Basic
 laurenod3            400    -
 abjugaor             200    -
-ploucroux            200    -
+Ploucroux            200    -
 bertramthedog        100    -
-fabi_caruana         75     -
+the_hippo_defense    75     -
 salah71              60     -
-radioactive74life    25     -
-xxgamerjasonxx       12     -
+Radioactive74Life    25     -
+rampingx             12     -
 mainsequence12       11     -
 keyossa              10     -
 romanchessmaster     5      -
