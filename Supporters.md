@@ -28,6 +28,7 @@ Date                   Who         How much   Message                Perk
 ```
 Date                   Who          Type   Month  Perk
 ---------------------- ------------ ------ ----- -------------------------------
+09/01/2018 06:50 PM    raultm       Tier-1    1   Basic
 08/25/2018 06:05 PM    chesskudo    Tier-1    1   Basic
 08/25/2018 03:49 PM    manishgori   Tier-1    1   Basic
 08/23/2018 06:25 PM    drobille     Tier-1    1   Basic
