@@ -17,7 +17,7 @@ You can choose one of:
 
 ## Intermediate 💪 (sub tier-2 / 10$ / 1000 bits)
 
-1 hour of private chess lesson (private or no the stream, it's your call).
+1 hour of private chess lesson (private or on the stream, it's your call).
 Any subject you want to learn or train.
 
 ## Advanced 🏆 (sub tier-3 / 25$ / 2500 bits)
