@@ -54,6 +54,8 @@ Who                  Bits   Perk
 jasonpierresweeney   500    Basic
 laurenod3            400    -
 abjugaor             200    -
+ploucroux            200    -
+bertramthedog        100    -
 fabi_caruana         75     -
 salah71              60     -
 radioactive74life    25     -
@@ -61,4 +63,6 @@ xxgamerjasonxx       12     -
 mainsequence12       11     -
 keyossa              10     -
 romanchessmaster     5      -
+xisparks             1      -
+gary_fang            1      -
 ```
