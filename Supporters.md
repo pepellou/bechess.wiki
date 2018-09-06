@@ -53,8 +53,9 @@ Who                  Bits   Perk
 -------------------- ------ ----------
 JasonPierreSweeney   500    Basic
 laurenod3            400    -
+Ploucroux            300    -
 abjugaor             200    -
-Ploucroux            200    -
+weismonsters         200    -
 bertramthedog        100    -
 the_hippo_defense    75     -
 salah71              60     -
