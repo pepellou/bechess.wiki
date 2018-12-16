@@ -51,6 +51,6 @@ Another example: you donate 15$ and ask Pepe for a match **and** a 1h private le
 ## While it's affordable
 
 A 1h private lesson takes at least 1 hour of Pepe time. A match can take up to 3 hours.
-If subscriptions start to rain (why not? 😏) and everyone redeems these perks, it might be required to cancel the cumulativeness and allow redeeming the first donation/subscription.
+If subscriptions start to rain (why not? 😏) and everyone redeems these perks, it might be required to cancel the cumulativeness and allow redeeming only for the first donation/subscription.
 
 However, as stated at the beginning of this page, **We want every support to be rewarded**, so in that case, we would come up with something that is both beneficial for the supporters and not very time-costly for Pepe.
