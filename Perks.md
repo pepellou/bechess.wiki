@@ -3,9 +3,9 @@ If you're not sure how to support this project, check out the [Donate/Subscribe 
 
 # How to redeem a perk?
 
-We usually contact you after you donate/subscribe.
-If after a week we didn't, then please contact us (via PM on twitch).
+The best way is filling [this form](https://forms.gle/Ao1B41T7CWny8Rzm7).
 
+If you don't like forms, feel free to find another way to reach Pepe ([twitch](https://twitch.tv/pepellou), [discord](https://discord.gg/2esMbJy), [twitter](https://twitter.com/pepellou), [instagram](https://instagram.com/pepellou), etc).
 
 # What are the perks?
 
