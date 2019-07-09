@@ -1,4 +1,4 @@
-[[[https://raw.githubusercontent.com/pepellou/bechess/master/twitch/112x112/pepellWater.png|alt=BeChess]]](BeChess)
+[[[https://raw.githubusercontent.com/pepellou/bechess/master/assets/img/logo.png|alt=BeChess]]](BeChess)
 --
 [Introduction](Introduction)   
 [Community](Community)   
