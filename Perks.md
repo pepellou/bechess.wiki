@@ -12,7 +12,7 @@ If you don't like forms, feel free to find another way to reach Pepe ([twitch](h
 ## Basic 👌 (sub tier-1 / 5$ / 500 bits)
 
 You can choose one of:
-* 10-games Match against Pepe (max 10 min games, any chess variant supported by [lichess.org](https://lichess.org/))
+* 10-games Match against Pepe (max 10 min games, any chess variant supported by [lichess.org](https://lichess.org/variant))
 * Choose the subject for the next stream (anything as long as it's chess-related)
 
 ## Intermediate 💪 (sub tier-2 / 10$ / 1000 bits)
